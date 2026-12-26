@@ -68,7 +68,7 @@ function App() {
 
   return (
     <div className="app">
-      <Entete titre="Mes tâches" sousTitre="Mon premier projet React" />
+      <Entete titre="Mes tâches" sousTitre="Mon projet React" />
       <Carte titre="Heure actuelle">
         <Horloge />
       </Carte>
@@ -93,7 +93,7 @@ function App() {
       <Carte titre="Statistiques">
         <Statistiques taches={taches} />
       </Carte>
-      <Pied auteur="HamzaYQ" />
+      <Pied auteur="Hamza Yaquine" />
     </div>
   )
 }
